@@ -1,0 +1,13 @@
+# Local environments
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local raw challenge input: do not publish raw ZIP or extracted source files.
+data/raw/*.zip
+data/raw/zippto_night_owl_extracted/
+
+# OS/editor files
+.DS_Store
+.vscode/
