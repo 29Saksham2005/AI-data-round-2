@@ -1,0 +1,4 @@
+Check,Result,p-value,Interpretation
+Assigned group split vs 50/50,"21,098 free / 20,902 control",0.341349404644516,No evidence of allocation imbalance.
+City distribution,Chi-square=2.406,0.4924894781041237,City mix is balanced across groups.
+Customer signup date,SMD=0.0255,0.008847049710760842,Statistically detectable but very small standardized difference.

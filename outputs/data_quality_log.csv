@@ -1,0 +1,7 @@
+Issue,Rows before,Rows affected,Rows after / outcome,Fix
+Duplicate order rows,340249,3702,336547,Deduplicate on order_id after validating the duplicate copies; prefer app row if both app and legacy copies exist.
+City spelling / casing aliases,13,102359,4,"Trim whitespace, lowercase for matching, map aliases to Bengaluru, Mumbai, Gurugram, Hyderabad."
+UTC timestamps mixed with IST,340249,102224,All parseable timestamps represented as IST,Convert Z-suffixed UTC timestamps to Asia/Kolkata; parse naive app timestamps as IST before hour/date logic.
+Refunds recorded as negative rows,10128,10128,"10,005 unique refund rows linked to delivered orders","Deduplicate, remove -R suffix to find the base order_id, aggregate negative GMV, and subtract it from original delivered order GMV."
+Test orders,917,900,"335,647 non-test rows after removal",Remove is_test=True rows after deduplication; all 917 raw customer-key misses were test rows.
+Non-delivered statuses,18921,18666,"316,981 delivered orders retained",Exclude cancellations; keep refunds as a separate negative-GMV table linked to the delivered order.

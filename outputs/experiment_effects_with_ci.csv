@@ -1,0 +1,6 @@
+Metric,Free delivery,Control,Difference (free - control),95% CI,p-value,Significant at 5%
+Night conversion,21.53%,21.18%,+0.35 pp,"[-0.43, +1.14] pp",0.37727803183045366,False
+Night orders per assigned user,0.7467,0.6501,+0.0966,"[+0.0670, +0.1262]",1.6609750493178342e-10,True
+AOV per night order,₹475.54,₹474.54,₹+0.99,"[₹-4.21, ₹+6.19]",0.7081192214413168,False
+Night contribution margin per assigned user,₹-26.69,₹-7.26,₹-19.43,"[₹-20.81, ₹-18.05]",5.1015228420425984e-166,True
+Night contribution margin per night order,₹-35.74,₹-11.17,₹-24.57,"[₹-26.15, ₹-22.99]",1.1168105757726107e-203,True
